@@ -1,0 +1,8 @@
+{
+  "name": "IMAJOY",
+  "description": "Permainan papan multipemain daring The Square dengan 10 objek 3D pilihan, daftar tunggu langsung, notifikasi undangan, dukungan bahasa Indonesia & Arab, dan papan skor.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}

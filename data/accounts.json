@@ -1,0 +1,48 @@
+[
+  {
+    "email": "test@example.com",
+    "name": "Tester",
+    "pendingName": null,
+    "verified": true,
+    "verifyTokenHash": null,
+    "verifyTokenExpiresAt": null,
+    "isAdmin": false,
+    "plan": "free",
+    "planDuration": "none",
+    "planExpiresAt": null,
+    "blocked": false,
+    "createdAt": "2026-11-28T10:57:01.561Z",
+    "updatedAt": "2026-11-28T10:57:01.561Z",
+    "lastBackupAt": "2026-11-28T10:57:01.561Z",
+    "statsBackup": {
+      "matchesPlayed": 0,
+      "matchesWon": 0,
+      "roundsWon": 0,
+      "lastGameName": null,
+      "lastPlayedAt": null
+    }
+  },
+  {
+    "email": "amrosadik2024@gmail.com",
+    "name": "Amr Alshehari",
+    "pendingName": null,
+    "verified": true,
+    "verifyTokenHash": null,
+    "verifyTokenExpiresAt": null,
+    "isAdmin": true,
+    "plan": "premium",
+    "planDuration": "forever",
+    "planExpiresAt": null,
+    "blocked": false,
+    "createdAt": "2026-11-28T10:57:05.084Z",
+    "updatedAt": "2026-11-28T10:57:05.084Z",
+    "lastBackupAt": "2026-11-28T10:57:05.084Z",
+    "statsBackup": {
+      "matchesPlayed": 0,
+      "matchesWon": 0,
+      "roundsWon": 0,
+      "lastGameName": null,
+      "lastPlayedAt": null
+    }
+  }
+]

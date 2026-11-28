@@ -1,0 +1,30 @@
+[
+  {
+    "id": "78f8fa91-6694-4c41-bcb6-1ae63fe3266a",
+    "playedAt": "2026-11-25T13:54:57.702Z",
+    "gameName": "CARDS",
+    "boardSize": 0,
+    "player1Name": "CardsP1",
+    "player1ObjectId": "cards-spades",
+    "player1Score": 7,
+    "player2Name": "CardsP2",
+    "player2ObjectId": "cards-hearts",
+    "player2Score": 9,
+    "kingName": "CardsP2",
+    "totalRoundsPlayed": 1
+  },
+  {
+    "id": "19111261-d990-488e-b416-eefd743d2c01",
+    "playedAt": "2026-11-25T13:26:49.613Z",
+    "gameName": "The Square",
+    "boardSize": 3,
+    "player1Name": "nasi",
+    "player1ObjectId": "mahkota",
+    "player1Score": 1,
+    "player2Name": "Bot IMAJOY",
+    "player2ObjectId": "kompas-pelaut",
+    "player2Score": 2,
+    "kingName": "Bot IMAJOY",
+    "totalRoundsPlayed": 3
+  }
+]

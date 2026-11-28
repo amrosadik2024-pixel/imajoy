@@ -1,0 +1,54 @@
+{
+  "entities": {
+    "UserAccount": {
+      "title": "UserAccount",
+      "description": "User account and profile persistence in IMAJOY",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "name": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "verified": {
+          "type": "boolean"
+        },
+        "isAdmin": {
+          "type": "boolean"
+        },
+        "plan": {
+          "type": "string",
+          "enum": ["free", "premium"]
+        },
+        "planDuration": {
+          "type": "string",
+          "enum": ["none", "1m", "3m", "forever"]
+        },
+        "planExpiresAt": {
+          "type": "string"
+        },
+        "blocked": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string"
+        },
+        "updatedAt": {
+          "type": "string"
+        }
+      },
+      "required": ["email", "name", "verified"]
+    }
+  },
+  "firestore": {
+    "/accounts/{email}": {
+      "schema": {
+        "$ref": "#/entities/UserAccount"
+      },
+      "description": "User accounts and subscription records"
+    }
+  }
+}
