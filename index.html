@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IMAJOY — The Square</title>
+    <meta
+      name="description"
+      content="Mainkan The Square bersama pasangan atau teman di IMAJOY. Pilih objek 3D favoritmu, susun garis lurus, dan jadilah Raja Permainan!"
+    />
+    <meta property="og:title" content="IMAJOY — The Square" />
+    <meta
+      property="og:description"
+      content="Mainkan The Square bersama pasangan atau teman di IMAJOY."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#10B981" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="IMAJOY" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@500;700&family=Outfit:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#F4F7F9] text-slate-900 antialiased selection:bg-pink-200 selection:text-pink-950">
+    <div id="root"></div>
+    <script>
+      window.__imajoyInstallPrompt = null;
+      window.__imajoyAppInstalled = false;
+      window.addEventListener('beforeinstallprompt', function (e) {
+        e.preventDefault();
+        window.__imajoyInstallPrompt = e;
+      });
+      window.addEventListener('appinstalled', function () {
+        window.__imajoyAppInstalled = true;
+        window.__imajoyInstallPrompt = null;
+      });
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
